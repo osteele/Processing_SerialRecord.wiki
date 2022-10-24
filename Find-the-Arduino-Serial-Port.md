@@ -28,8 +28,6 @@ with a call that specifies the name or number of the Arduino port:
   String serialPortName = SerialUtils.findArduinoPort("/dev/cu.OS88810015157");
 ```
 
-or
-
 ```processing
   String serialPortName = SerialUtils.findArduinoPort(1);
 ```
@@ -43,7 +41,7 @@ There are three techniques that you can use to discover which port is connected 
 If you have used the Arduino IDE to successfully upload a sketch, then the Arduino IDE knows which port the Arduino is connected to.
 
 In your sketch window in the Arduino IDE, click on the name of the board at the top (in the example screenshot, "Arduino Uno").
-In the list that appears, one of the items has a checkbox. Make a note of the smaller text in the selected item (in the screenshot, `/dev/cu.usbmodem2232401`), and modify the *Processing* sketch to add this string as an argument: ``SerialUtils.findArduinoPort("/dev/cu.usbmodem2232401")`.
+In the list that appears, one of the items has a checkbox. Make a note of the smaller text in the selected item (in the screenshot, `/dev/cu.usbmodem2232401`), and modify the *Processing* sketch to add this string as an argument: `SerialUtils.findArduinoPort("/dev/cu.usbmodem2232401")`.
 
 <img src="https://user-images.githubusercontent.com/674/197548903-2096dfb0-694f-420a-9079-60d807dfa232.png" width="50%" />
 
