@@ -1,5 +1,7 @@
 # Finding the Arduino Serial Port
 
+## `SerialUtils.findArduinoPort()`
+
 The [Processing Serial Library](https://processing.org/reference/libraries/serial/index.html) provides a constructor [`Serial()`](https://processing.org/reference/libraries/serial/Serial.html) that opens a **serial port connection**. This connection is used to communicate with an Arduino (or other device), that is connected to one of USB ports of the computer that is running the Processing sketch.
 
 The `SerialUtils.findArduinoPort()` function in [SerialRecord for Processing](https://osteele.github.io/Processing_SerialRecord/) uses a heuristic to find the name of the serial port that the Arduino is probably connected to. If it can't identify this port, it prints out a list of ports, e.g.:
@@ -42,6 +44,8 @@ If you have used the Arduino IDE to successfully upload a sketch, then the Ardui
 
 In your sketch window in the Arduino IDE, click on the name of the board at the top (in the example screenshot, "Arduino Uno").
 In the list that appears, one of the items has a checkbox. Make a note of the smaller text in the selected item (in the screenshot, `/dev/cu.usbmodem2232401`), and modify the *Processing* sketch to add this string as an argument: ``SerialUtils.findArduinoPort("/dev/cu.usbmodem2232401")`.
+
+<img src="https://user-images.githubusercontent.com/674/197548903-2096dfb0-694f-420a-9079-60d807dfa232.png" width="50%" />
 
 ### Method 2: Compare the list of ports when the Arduino is connected and disconnected
 
