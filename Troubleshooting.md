@@ -4,7 +4,9 @@ When you run the sketch, a red error message is displayed at the bottom of the s
 
 <img width="691" alt="couldnt-load-jssc" src="https://user-images.githubusercontent.com/674/197658849-9368c8b5-fece-4911-b94d-ab20ef6a22de.png">
 
-If you are running Processing 4.0.1 on an Apple Silicon computer, this is an expected error. See [this page](https://notes.osteele.com/courses/interaction-lab/using-serial-with-processing-4-on-apple-silicon) for step-by-step instructions on how to solve it.
+If you are running Processing 4.0.1 on an Apple Silicon computer, this is an expected error.
+It affects any sketch that uses the serial port; it is not specific to the SerialRecord library.
+See [this page](https://notes.osteele.com/courses/interaction-lab/using-serial-with-processing-4-on-apple-silicon) for step-by-step instructions on how to solve the problem.
 
 ## Display window is gray; error message is shown in the sketch window
 
