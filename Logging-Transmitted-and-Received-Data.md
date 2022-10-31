@@ -4,9 +4,9 @@ The SerialRecord library can be set to display transmitted and received data in 
 
 By default, transmitted and received data is displayed at the bottom of the canvas, respectively prefixed by `TX` and `RX`.
 
-Call `serialRecord.logToCanvas(false)` to disable this display, where `serialRecord` is an instance of `SerialRecord` that has been created via a statement such `serialRecord = new SerialRecord(this, serialPort)` in the sketch `setup()` function.
+To disable display to canvas: Call `serialRecord.logToCanvas(false)`, where `serialRecord` is an instance of `SerialRecord` that has been created via a statement such `serialRecord = new SerialRecord(this, serialPort)` in the sketch `setup()` function.
 
-Call `serialRecord.logToCanvas()` or `serialRecord.logToCanvas(true)` to re-enable it.
+To enable display to canvas: Call `serialRecord.logToCanvas()` or `serialRecord.logToCanvas(true)`, where `serialRecord` is an instance of `SerialRecord`.
 
 The advantages of displaying transmitted data on the canvas, over logging it to the console, are:
 
@@ -25,9 +25,11 @@ If you are creating a visual effect on the canvas, you will at some point want t
 
 ## Logging transmitted data to the console
 
-Call `serialRecord.logToConsole()` or `serialRecord.logToConsole(true)` to begin logging transmitted and received data to the console.
+Transmitted and received data can be automatically logged to the text console.
 
-Call `serialRecord.logToConsole(false)` to disable this feature.
+To enabled logging to the console: Call `serialRecord.logToConsole()` or `serialRecord.logToConsole(true)`.
+
+To enabled logging to the console: Call `serialRecord.logToConsole(false)`.
 
 The advantages of displaying transmitted data on the canvas, over logging it to the console, are:
 
