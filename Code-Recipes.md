@@ -1,13 +1,19 @@
 # Recipes
 
-## Log transmitted and received lines to the console
+## Log transmitted and received lines to the text console
+
+The library can be configured to log transmitted and received records to the text console (at the bottom of the source code window).
+
+Note: The [documentation for the Processing Serial library](https://processing.org/reference/libraries/serial/index.html) does *not* recommend using the console in this way for high-speed data. "When sending data to the console, such as via print() or println(), note that the console is relatively slow. It does not support high-speed, real-time output (such as at 60 frames per second). For real-time monitoring of serial values, render those values to the Processing window during draw()." The SerialRecord library supports it anyway, for monitoring data that is only sent or received occasionally, or if you are comfortable ignoring the Processing web site's recommendations.
 
 After an instance of `SerialRecord` has been created, call `serialRecord.log(true)`. For example:
 
 ```java
   serialRecord = new SerialRecord(this, serialPort, 2);
-  serialRecord.
+  serialRecord.log(true)
 ```
+
+At this point, any records sent via `serialRecord.send()` or received via `serialRecord.receive()` or its synonymous, will be logged to the console.
 
 ## Display the most-recently transmitted and received lines on the canvas
 
